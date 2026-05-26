@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Recipe Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Quick Recipe Finder</h1>
+    <nav>
+      <button onclick="showPage('home')">Home</button>
+      <button onclick="showPage('input')">Enter Ingredients</button>
+      <button onclick="showPage('suggestions')">View Recipes</button>
+    </nav>
+  </header>
+
+  <!-- Pages -->
+  <main>
+    <!-- Home Page -->
+    <section id="home" class="page">
+      <div class="welcome-container">
+        <h2>Welcome to Quick Recipe Finder</h2>
+        <button onclick="showPage('input')">Get Started</button>
+      </div>
+    </section>
+
+    <!-- Ingredient Input Page -->
+    <section id="input" class="page hidden">
+      <h2>Enter Ingredients</h2>
+      <input type="text" id="ingredientsInput" placeholder="e.g. egg, tomato, bread">
+      <button onclick="findRecipes()">Find Recipes</button>
+    </section>
+
+    <!-- Recipe Suggestions Page -->
+    <section id="suggestions" class="page hidden">
+      <h2>Recipe Suggestions</h2>
+      <ul id="recipeList"></ul>
+      <button class="surprise-btn" onclick="surpriseMe()">Surprise Me!</button>
+    </section>
+
+    <!-- Recipe Details Page -->
+    <section id="details" class="page hidden">
+      <h2 id="recipeTitle"></h2>
+      <p id="recipeIngredients"></p>
+      <p id="recipeSteps"></p>
+      <button onclick="showPage('suggestions')">Back to Suggestions</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
