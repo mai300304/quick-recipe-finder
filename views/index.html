@@ -39,6 +39,14 @@
       <h2>Recipe Suggestions</h2>
       <ul id="recipeList"></ul>
       <button class="surprise-btn" onclick="surpriseMe()">Surprise Me!</button>
+      <hr>
+      <h3>Add a New Recipe</h3>
+      <div class="add-recipe-form">
+        <input type="text" id="newRecipeTitle" placeholder="Recipe Title">
+        <input type="text" id="newRecipeIngredients" placeholder="Ingredients (comma separated)">
+        <textarea id="newRecipeSteps" placeholder="Steps..."></textarea>
+        <button onclick="addRecipe()">Add Recipe</button>
+      </div>
     </section>
 
     <!-- Recipe Details Page -->

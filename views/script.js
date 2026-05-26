@@ -56,3 +56,35 @@ function showRecipeDetails(recipe) {
   document.getElementById('recipeSteps').textContent = "Steps: " + recipe.steps;
   showPage('details');
 }
+
+// Add a new recipe to the array and refresh the list
+function addRecipe() {
+  const title = document.getElementById('newRecipeTitle').value;
+  const ingredients = document.getElementById('newRecipeIngredients').value;
+  const steps = document.getElementById('newRecipeSteps').value;
+
+  if (title && ingredients && steps) {
+    const newRecipe = {
+      title: title,
+      ingredients: ingredients,
+      steps: steps
+    };
+    recipes.push(newRecipe);
+    
+    // Clear inputs
+    document.getElementById('newRecipeTitle').value = '';
+    document.getElementById('newRecipeIngredients').value = '';
+    document.getElementById('newRecipeSteps').value = '';
+    
+    alert('Recipe added successfully!');
+    
+    // Refresh the list to show the new recipe
+    // Since findRecipes() filters by input, we can call it with an empty input 
+    // or create a separate function to display all recipes.
+    // For now, let's just trigger a search with empty input to show all.
+    document.getElementById('ingredientsInput').value = '';
+    findRecipes();
+  } else {
+    alert('Please fill in all fields');
+  }
+}

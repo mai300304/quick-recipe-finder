@@ -108,3 +108,36 @@ li button:hover {
 .surprise-btn:hover {
   background: #444;
 }
+
+/* Add Recipe Form */
+.add-recipe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.add-recipe-form input, .add-recipe-form textarea {
+  padding: 8px;
+  border: 1px solid #000;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.add-recipe-form textarea {
+  height: 80px;
+}
+
+.add-recipe-form button {
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-recipe-form button:hover {
+  background: #444;
+}
